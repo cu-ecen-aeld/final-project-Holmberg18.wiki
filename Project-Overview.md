@@ -1,3 +1,5 @@
+# Introduction
+
 Welcome to the final-project-Holmberg18 wiki!
 
 _Goal_: To successfully port an existing character driver and application from QEMU to a physical Raspberry Pi Model B, demonstrating the complete embedded software lifecycle from build to deployment.
