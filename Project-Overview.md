@@ -26,4 +26,32 @@ To gain hands-on experience with cross-compilation, hardware debugging, and inte
 
 Overall, the diagram shows a self-contained project that meets all requirements for programming a Linux image, character driver, and application on real world hardware.
 
+# Target Build System
+
+We will be using Buildroot for a fast, simple solo project to be tested on a mature product.
+
+# Hardware Platform
+
+Raspberry Pi Model B 4GB is the chosen target hardware given its robust documentation and support supporting Linux images and Buildroot implementations.
+
+# Open Source Projects
+
+None specified beyond the base Buildroot packages and the Linux kernel
+
+# Previous Content
+
+Rather from building from scratch, I'll use a character driver and existing userspace application from previous assignments.
+
+# Course Content
+
+The project will encompass building a Linux image with Buildroot, developing out-of-tree kernel modules and physical hardware deployment instead of QEMU emulation.
+
+# New Content
+
+Since we are using real hardware, debugging will be specific for that domain including unique deployment strategies (i.e. `scp`) to save reflashing the SD card every application or driver change.
+
+# Source Code Organization
+
+   - This repository will hold the Buildroot configuration and project wiki.
+   - The character driver and application code will be stored in the existing `assignments-3-and-later-Holmberg18` repository and referenced by url and git commit hash and integrated into the Buildroot image via a custom package.
 
