@@ -55,3 +55,6 @@ Since we are using real hardware, debugging will be specific for that domain inc
    - This repository will hold the Buildroot configuration and project wiki.
    - The character driver and application code will be stored in the existing `assignments-3-and-later-Holmberg18` repository and referenced by url and git commit hash and integrated into the Buildroot image via a custom package.
 
+# Schedule Page
+
+https://github.com/users/Holmberg18/projects/4/views/1
