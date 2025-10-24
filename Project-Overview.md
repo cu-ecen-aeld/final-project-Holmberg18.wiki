@@ -1,60 +1,132 @@
-# Introduction
+# RPi4 System Health Monitor with Web Interface
 
-Welcome to the final-project-Holmberg18 wiki!
+## Project Overview
 
-## Goal
+### Goals & Motivation
+**Goal:** To develop a comprehensive system health monitoring solution for Raspberry Pi 4 that provides real-time telemetry through a web interface, demonstrating full-stack embedded Linux development.
 
-To successfully port an existing character driver and application from QEMU to a physical Raspberry Pi Model B, demonstrating the complete embedded software lifecycle from build to deployment.
+**Motivation:** This project showcases the complete embedded software lifecycle - from custom Linux image creation with Buildroot to userspace application development and web service integration. It provides real world experience with system programming, web technologies, and embedded Linux deployment.
 
-## Motivation
+### System Architecture Diagram
 
-To gain hands-on experience with cross-compilation, hardware debugging, and integrating custom code into a production-style embedded Linux image.
 
-# Diagram
+### Target Build System
+- **Buildroot** - Selected for its simplicity, fast build times, and minimal resource footprint, making it ideal for the Raspberry Pi 4 platform.
 
-<img width="2284" height="3444" alt="image" src="https://github.com/user-attachments/assets/9a8dae25-d860-436a-b11e-4dc9899df9c1" />
+### Hardware Platform
+- **Raspberry Pi 4 Model B (4GB)**
 
-## Diagram Overview
+### Open Source Projects
+- **lighttpd** - Lightweight web server for serving the monitoring interface
+- **Linux Kernel** - Standard kernel with thermal and PWM subsystems enabled
+- **No external libraries beyond base Buildroot packages**
 
-1. _Host Computer_: The development machine where the custom Buildroot image is cross-compiled. The final image generated is written to a SD card for booting the Raspberry Pi. During development, the `scp` command will be used to quickly transfer updated application and driver changes for fast and iterative development and boosting the speed of the test cycle.
+### Previous Assignment Content
+- **Buildroot customization** from earlier course assignment
+- **System programming concepts** from character driver and userspace application development
+- **Cross-compilation and deployment** workflows established in previous work
 
-2. _Raspberry Pi_ (Target Hardware): The Pi boots the custom Linux image built by Buildroot. The image will contain two key custom components:
-   - Linux Kernel Module (`aesdchar.ko`): The character driver from previous assignments, loaded into the kernel. From there, it will create the device node: `/dev/aesdcar`
-   - Userspace Application (`aesd-app`): The application that interacts with the driver by reading from and writing to the `/dev/aesdchar` device node.
+### Course Content Utilization
+This project integrates multiple embedded Linux concepts covered throughout the course:
+- Custom Linux image creation with Buildroot
+- System configuration and kernel customization
+- Userspace application development
+- System programming (procfs, sysfs interfaces)
+- Web server integration and network services
+- Embedded deployment and debugging strategies
 
-3. _Data Flow_: The primary interaction of the project is the **read/write** communication between the user application and the driver via the `dev/aesdchar` interface.
+### New Content & Learning Outcomes
+- **Web interface development** for embedded systems
+- **Real-time system monitoring** techniques
+- **JSON API design** for embedded applications
+- **Lightweight web server** configuration and integration
+- **Remote monitoring** and management strategies
 
-Overall, the diagram shows a self-contained project that meets all requirements for programming a Linux image, character driver, and application on real world hardware.
+## Source Code Organization
 
-# Target Build System
+### Repository Structure
 
-We will be using Buildroot for a fast, simple solo project to be tested on a mature product.
 
-# Hardware Platform
 
-Raspberry Pi Model B 4GB is the chosen target hardware given its robust documentation and support supporting Linux images and Buildroot implementations.
 
-# Open Source Projects
 
-None specified beyond the base Buildroot packages and the Linux kernel
+### Source Code Management
+- **Primary Repository:** Contains Buildroot configuration and project documentation
+- **Buildroot Integration:** Custom package for system monitor daemon
+- **Web Content:** Static HTML/CSS/JS files served by lighttpd
 
-# Previous Content
+## Team Members & Roles
+**Project Lead - Jon Holmberg**
+- **Role:** Full-stack embedded developer
+- **Responsibilities:** 
+  - Buildroot configuration and image creation
+  - System monitor daemon development
+  - Web interface design and implementation
+  - System integration and testing
+  - Documentation and demo creation
 
-Rather from building from scratch, I'll use a character driver and existing userspace application from previous assignments.
+## Project Schedule
 
-# Course Content
+### Sprint Overview
+The project is organized into three 1-week sprints following Agile methodology:
 
-The project will encompass building a Linux image with Buildroot, developing out-of-tree kernel modules and physical hardware deployment instead of QEMU emulation.
+#### Sprint 1: Foundation & Core Monitoring
+**Goal:** Establish basic system monitoring capabilities
+- **Task 1:** Buildroot configuration for RPi4 with web server
+  - *Definition of Done:* RPi4 boots to network login prompt, lighttpd starts automatically
+- **Task 2:** System monitor daemon for temperature reading
+  - *Definition of Done:* Daemon runs at startup, logs temperature data to console
 
-# New Content
+#### Sprint 2: Web Interface & Data API
+**Goal:** Implement web-based monitoring interface
+- **Task 1:** JSON API for system statistics
+  - *Definition of Done:* Daemon writes structured JSON data to /tmp/system_stats.json
+- **Task 2:** Dynamic web interface with auto-refresh
+  - *Definition of Done:* Web page displays real-time temperature with 2-second updates
 
-Since we are using real hardware, debugging will be specific for that domain including unique deployment strategies (i.e. `scp`) to save reflashing the SD card every application or driver change.
+#### Sprint 3: Polish & Advanced Features
+**Goal:** Complete all functionality and prepare demo
+- **Task 1:** Virtual fan control algorithm implementation
+  - *Definition of Done:* Web interface shows calculated fan speeds based on temperature thresholds
+- **Task 2:** System resource monitoring (CPU, memory)
+  - *Definition of Done:* Web page displays comprehensive system health metrics
+- **Task 3:** Final documentation and demo video
+  - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
 
-# Source Code Organization
-
-   - This repository will hold the Buildroot configuration and project wiki.
-   - The character driver and application code will be stored in the existing `assignments-3-and-later-Holmberg18` repository and referenced by url and git commit hash and integrated into the Buildroot image via a custom package.
-
-# Schedule Page
-
+### GitHub Project Board
 https://github.com/users/Holmberg18/projects/4/views/1
+
+## Technical Implementation Details
+
+### Key Components
+
+1. **System Monitor Daemon**
+   - Continuous background process
+   - Reads thermal data from `/sys/class/thermal/thermal_zone0/temp`
+   - Calculates system statistics from `/proc` filesystem
+   - Implements virtual fan control logic
+   - Outputs JSON data for web interface
+
+2. **Web Interface**
+   - Single-page application with auto-refresh
+   - Real-time temperature display with color-coded alerts
+   - Virtual fan speed visualization
+   - System resource usage charts
+   - Mobile-responsive design
+
+3. **Buildroot Configuration**
+   - Custom system image with minimal footprint
+   - lighttpd web server integration
+   - Automatic service startup configuration
+   - Network connectivity setup
+
+### Demonstration Plan
+The final demo will showcase:
+- Custom Buildroot image boot sequence
+- System monitor daemon operation
+- Web interface accessibility from external devices
+- Real-time data updates
+- Virtual fan control algorithm in action
+- System resource monitoring under load
+
+This project demonstrates a complete, professional-grade embedded monitoring solution using only the Raspberry Pi 4 hardware.
