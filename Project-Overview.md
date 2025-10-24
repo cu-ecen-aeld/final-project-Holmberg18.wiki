@@ -9,6 +9,7 @@
 
 ### System Architecture Diagram
 
+<img width="698" height="732" alt="image" src="https://github.com/user-attachments/assets/0f34afeb-0176-41f7-a2cb-9299dadd4feb" />
 
 ### Target Build System
 - **Buildroot** - Selected for its simplicity, fast build times, and minimal resource footprint, making it ideal for the Raspberry Pi 4 platform.
