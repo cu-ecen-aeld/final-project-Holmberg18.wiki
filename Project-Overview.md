@@ -86,10 +86,17 @@ The project is organized into three 1-week sprints following Agile methodology:
 
 **Sprint 1 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 1 Project Tasks updated.
 
-### Sprint 2: Web Interface & Data API (Current Sprint)
+### Sprint 2: Web Interface & Data API 🔳 (Current Sprint)
 **Goal:** Implement web-based monitoring interface
 - **Task 1:** JSON API for system statistics
-  - *Definition of Done:* Daemon writes structured JSON data to /tmp/system_stats.json
+  -  *Definition of Done:*
+     - [ ] System monitor daemon updated to to write JSON data to `/tmp/system_stats.json`
+     - [ ] JSON includes temperature data with timestamp
+     - [ ] Data in JSON file includes format of: `{"temperature": 45.6, "timestamp": "2025-11-18 14:30:45", "unit": "celsius"}`
+     - [ ] JSON file updates every 2 seconds, same cadence as temperature readings
+     - [ ] Web server (lighttpd) has permissions to read
+     - [ ] JSON syntax is valid and is able to be parsed by standard JSON libraries
+     - [ ] Include screenshots of working build with no errors or crashes
   - *Status*: 🔳 In Progress
   - *Blockers*: None
 - **Task 2:** Dynamic web interface with auto-refresh
