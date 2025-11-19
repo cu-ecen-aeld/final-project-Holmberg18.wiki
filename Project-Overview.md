@@ -90,21 +90,26 @@ The project is organized into three 1-week sprints following Agile methodology:
 **Goal:** Implement web-based monitoring interface
 - **Task 1:** JSON API for system statistics
   - *Definition of Done:* Daemon writes structured JSON data to /tmp/system_stats.json
+  - *Status*: 🔳 In Progress
   - *Blockers*: None
 - **Task 2:** Dynamic web interface with auto-refresh
   - *Definition of Done:* Web page displays real-time temperature with 2-second updates
+  - *Status*: 🔳 In Progress
   - *Blockers*: None
 
 ### Sprint 3: Polish & Advanced Features
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
   - *Definition of Done:* Web interface shows calculated fan speeds based on temperature thresholds
+  - *Status*: 🔳 TODO
   - *Blockers*: None
 - **Task 2:** System resource monitoring (CPU, memory)
   - *Definition of Done:* Web page displays comprehensive system health metrics
+  - *Status*: 🔳 TODO
   - *Blockers*: None
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
+  - *Status*: 🔳 TODO
   - *Blockers*: None
 
 ### Timeline Adjustments
