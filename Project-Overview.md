@@ -101,7 +101,14 @@ The project is organized into three 1-week sprints following Agile methodology:
   - *Status*: 🔳 In Progress
   - *Blockers*: None
 - **Task 2:** Dynamic web interface with auto-refresh
-  - *Definition of Done:* Web page displays real-time temperature with 2-second updates
+  - *Definition of Done:*
+    - [ ] Web page automatically refreshes temperature display every 2 seconds
+    - [ ] JavaScript fetches data from JSON API endpoint
+    - [ ] Temperature updates in real-time without a page reload
+    - [ ] Useful color coded temperature alerts (e.g. green < 50°C, yellow 50-70°C, red > 70°C)
+    - [ ] A useful visual indicator for showing the last update time
+    - [ ] Error handling incase of missing or unavailable JSON data
+    - [ ] Provide screenshots for each completed subtask of DoD w/ no errors or crashes
   - *Status*: 🔳 In Progress
   - *Blockers*: None
 
