@@ -121,7 +121,7 @@ https://github.com/users/Holmberg18/projects/4/views/1
    - Automatic service startup configuration
    - Network connectivity setup
 
-# Hardware Testing Procedure
+## Hardware Testing Procedure
 
 This outlines the procedure for flashing and testing the custom Buildroot image on the Raspberry Pi 4 hardware.
 
@@ -133,7 +133,7 @@ This outlines the procedure for flashing and testing the custom Buildroot image 
 - Monitor
 - Power supply
 
-## Flashing the Image
+### Flashing the Image
 
 1.  **Use Raspberry Pi Imager:**
     - Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on your host machine.
@@ -143,14 +143,14 @@ This outlines the procedure for flashing and testing the custom Buildroot image 
     - Click "Choose Storage" and select the correct SD card device.
     - Click "Write" and wait for the process to complete. Do not remove the card during this process.
 
-## Physical Setup and Boot Test
+### Physical Setup and Boot Test
 
 1.  **Insert the SD Card:** Safely eject the SD card from your computer and insert it into the Raspberry Pi 4.
 2.  **Connect HDMI:** Connect one end of the HDMI cable to the Raspberry Pi and the other end to your monitor.
 3.  **Apply Power:** Connect the power supply to the Raspberry Pi to boot it.
 4.  **Verify Boot:** The monitor should display the kernel boot messages, followed by the Buildroot login prompt. A successful login confirms that the image was built and flashed correctly.
 
-### Demonstration Plan
+## Demonstration Plan
 The final demo will showcase:
 - Custom Buildroot image boot sequence
 - System monitor daemon operation
