@@ -85,6 +85,7 @@ The project is organized into three 1-week sprints following Agile methodology:
   - *Blockers*: None
 
 **Sprint 1 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 1 Project Tasks updated.
+[**Sprint 1 Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-1-complete)
 
 ### Sprint 2: Web Interface & Data API 🔳 (Current Sprint)
 **Goal:** Implement web-based monitoring interface
