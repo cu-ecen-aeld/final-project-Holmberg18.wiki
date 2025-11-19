@@ -71,7 +71,8 @@ This project integrates multiple embedded Linux concepts covered throughout the 
 ### Sprint Overview
 The project is organized into three 1-week sprints following Agile methodology:
 
-### Sprint 1: Foundation & Core Monitoring :white_check_mark: COMPLETED
+### Sprint 1: Foundation & Core Monitoring :white_check_mark: COMPLETED - [**Release**](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-1-complete)
+
 **Goal:** Establish basic system monitoring capabilities
 - [x] **Task 1:** Buildroot configuration for RPi4 with web server
   - *Definition of Done:* RPi4 boots to network login prompt, lighttpd starts automatically
@@ -85,7 +86,6 @@ The project is organized into three 1-week sprints following Agile methodology:
   - *Blockers*: None
 
 **Sprint 1 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 1 Project Tasks updated.
-[**Sprint 1 Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-1-complete)
 
 ### Sprint 2: Web Interface & Data API 🔳 (Current Sprint)
 **Goal:** Implement web-based monitoring interface
