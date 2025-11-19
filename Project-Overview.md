@@ -71,28 +71,46 @@ This project integrates multiple embedded Linux concepts covered throughout the 
 ### Sprint Overview
 The project is organized into three 1-week sprints following Agile methodology:
 
-#### Sprint 1: Foundation & Core Monitoring
+### Sprint 1: Foundation & Core Monitoring :white_check_mark: COMPLETED
 **Goal:** Establish basic system monitoring capabilities
-- **Task 1:** Buildroot configuration for RPi4 with web server
+- [x] **Task 1:** Buildroot configuration for RPi4 with web server
   - *Definition of Done:* RPi4 boots to network login prompt, lighttpd starts automatically
-- **Task 2:** System monitor daemon for temperature reading
+  - *Status*: :white_check_mark: COMPLETED
+  - *Verification*: Successful boot to login prompt, lighttpd auto-starts
+  - *Blockers*: None
+- [x] **Task 2:** System monitor daemon for temperature reading
   - *Definition of Done:* Daemon runs at startup, logs temperature data to console
+  - *Status*: :white_check_mark: COMPLETED
+  - *Verification*: Daemon runs at startup, logs temperature every 2 seconds
+  - *Blockers*: None
 
-#### Sprint 2: Web Interface & Data API
+**Sprint 1 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 1 Project Tasks updated.
+
+### Sprint 2: Web Interface & Data API (Current Sprint)
 **Goal:** Implement web-based monitoring interface
 - **Task 1:** JSON API for system statistics
   - *Definition of Done:* Daemon writes structured JSON data to /tmp/system_stats.json
+  - *Blockers*: None
 - **Task 2:** Dynamic web interface with auto-refresh
   - *Definition of Done:* Web page displays real-time temperature with 2-second updates
+  - *Blockers*: None
 
-#### Sprint 3: Polish & Advanced Features
+### Sprint 3: Polish & Advanced Features
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
   - *Definition of Done:* Web interface shows calculated fan speeds based on temperature thresholds
+  - *Blockers*: None
 - **Task 2:** System resource monitoring (CPU, memory)
   - *Definition of Done:* Web page displays comprehensive system health metrics
+  - *Blockers*: None
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
+  - *Blockers*: None
+
+### Timeline Adjustments
+- *Original completion date*: 11.24.2025
+- *Current projected completion*: 11.28.2025
+- *Risks*: No major blockers identified in Sprint 1
 
 ### GitHub Project Board
 https://github.com/users/Holmberg18/projects/4/views/1
