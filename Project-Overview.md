@@ -83,7 +83,7 @@ The project is organized into three 1-week sprints following Agile methodology:
   - *Definition of Done:* Daemon runs at startup, logs temperature data to console
   - *Status*: :white_check_mark: COMPLETED
   - *Verification*: Daemon runs at startup, logs temperature every 2 seconds
-  - *Blockers*: None
+  - *Blockers*: Sprint 1, Task 1
 
 **Sprint 1 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 1 Project Tasks updated.
 
@@ -110,7 +110,7 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [ ] Error handling incase of missing or unavailable JSON data
     - [ ] Provide screenshots for each completed subtask of DoD w/ no errors or crashes
   - *Status*: 🔳 In Progress
-  - *Blockers*: None
+  - *Blockers*: Sprint 2, Task 1
 
 ### Sprint 3: Polish & Advanced Features
 **Goal:** Complete all functionality and prepare demo
