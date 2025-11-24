@@ -115,25 +115,25 @@ The project is organized into three 1-week sprints following Agile methodology:
 **Sprint 2 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 2 Project Tasks updated.
 
 
-### Sprint 3: Polish & Advanced Features
+### Sprint 3: Polish & Advanced Features 🔳 Current Sprint (In Progress)
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
   - *Definition of Done:* Web interface shows calculated fan speeds based on temperature thresholds
-  - *Status*: 🔳 TODO
+  - *Status*: 🔳 In Progress
   - *Blockers*: None
 - **Task 2:** System resource monitoring (CPU, memory)
   - *Definition of Done:* Web page displays comprehensive system health metrics
-  - *Status*: 🔳 TODO
+  - *Status*: 🔳 In Progress
   - *Blockers*: None
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
   - *Status*: 🔳 TODO
-  - *Blockers*: None
+  - *Blockers*: Sprint 3, Tasks 1 and 2
 
 ### Timeline Adjustments
 - *Original completion date*: 11.24.2025
 - *Current projected completion*: 11.28.2025
-- *Risks*: No major blockers identified in Sprint 1
+- *Risks*: No major blockers identified in Sprint 1 or Sprint 2
 
 ### GitHub Project Board
 https://github.com/users/Holmberg18/projects/4/views/1
