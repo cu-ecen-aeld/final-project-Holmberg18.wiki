@@ -87,30 +87,33 @@ The project is organized into three 1-week sprints following Agile methodology:
 
 **Sprint 1 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 1 Project Tasks updated.
 
-### Sprint 2: Web Interface & Data API 🔳 (Current Sprint)
+### Sprint 2: Web Interface & Data API :white_check_mark: COMPLETED - [**Release**](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-2-complete)
 **Goal:** Implement web-based monitoring interface
 - **Task 1:** JSON API for system statistics
   -  *Definition of Done:*
-     - [ ] System monitor daemon updated to to write JSON data to `/tmp/system_stats.json`
-     - [ ] JSON includes temperature data with timestamp
-     - [ ] Data in JSON file includes format of: `{"temperature": 45.6, "timestamp": "2025-11-18 14:30:45", "unit": "celsius"}`
-     - [ ] JSON file updates every 2 seconds, same cadence as temperature readings
-     - [ ] Web server (lighttpd) has permissions to read
-     - [ ] JSON syntax is valid and is able to be parsed by standard JSON libraries
-     - [ ] Include screenshots of working build with no errors or crashes
-  - *Status*: 🔳 In Progress
+     - [x] System monitor daemon updated to to write JSON data to `/tmp/system_stats.json`
+     - [x] JSON includes temperature data with timestamp
+     - [x] Data in JSON file includes format of: `{"temperature": 45.6, "timestamp": "2025-11-18 14:30:45", "unit": "celsius"}`
+     - [x] JSON file updates every 2 seconds, same cadence as temperature readings
+     - [x] Web server (lighttpd) has permissions to read
+     - [x] JSON syntax is valid and is able to be parsed by standard JSON libraries
+     - [x] Include screenshots of working build with no errors or crashes
+  - *Status*: :white_check_mark: COMPLETED
   - *Blockers*: None
 - **Task 2:** Dynamic web interface with auto-refresh
   - *Definition of Done:*
-    - [ ] Web page automatically refreshes temperature display every 2 seconds
-    - [ ] JavaScript fetches data from JSON API endpoint
-    - [ ] Temperature updates in real-time without a page reload
-    - [ ] Useful color coded temperature alerts (e.g. green < 50°C, yellow 50-70°C, red > 70°C)
-    - [ ] A useful visual indicator for showing the last update time
-    - [ ] Error handling incase of missing or unavailable JSON data
-    - [ ] Provide screenshots for each completed subtask of DoD w/ no errors or crashes
-  - *Status*: 🔳 In Progress
-  - *Blockers*: Sprint 2, Task 1
+    - [x] Web page automatically refreshes temperature display every 2 seconds
+    - [x] JavaScript fetches data from JSON API endpoint
+    - [x] Temperature updates in real-time without a page reload
+    - [x] Useful color coded temperature alerts (e.g. green < 50°C, yellow 50-70°C, red > 70°C)
+    - [x] A useful visual indicator for showing the last update time
+    - [x] Error handling in case of missing or unavailable JSON data
+    - [x] Provide screenshots for each completed subtask of DoD w/ no errors or crashes
+  - *Status*: :white_check_mark: COMPLETED
+  - *Blockers*: None
+
+**Sprint 2 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 2 Project Tasks updated.
+
 
 ### Sprint 3: Polish & Advanced Features
 **Goal:** Complete all functionality and prepare demo
