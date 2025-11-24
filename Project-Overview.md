@@ -118,13 +118,24 @@ The project is organized into three 1-week sprints following Agile methodology:
 ### Sprint 3: Polish & Advanced Features 🔳 Current Sprint (In Progress)
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
-  - *Definition of Done:* Web interface shows calculated fan speeds based on temperature thresholds
+  - *Definition of Done:*
+    - [ ] Define temperature thresholds for fan speed levels
+    - [ ] Implement fan control algorithm in the system monitor daemon
+    - [ ] Extend JSON API to include fan speed data
+    - [ ] Update web interface to display fan speed visually
+    - [ ] Test algorithm logic across all temperature boundaries
   - *Status*: 🔳 In Progress
   - *Blockers*: None
 - **Task 2:** System resource monitoring (CPU, memory)
-  - *Definition of Done:* Web page displays comprehensive system health metrics
-  - *Status*: 🔳 In Progress
-  - *Blockers*: None
+  - *Definition of Done:*
+    - [ ] Identify /proc filesystem sources for CPU and memory metrics
+    - [ ] Implement data collection functions for system resources in the daemon
+    - [ ] Expand JSON structure to include CPU, memory, and load average data
+    - [ ] Design and implement comprehensive resource display on the web dashboard
+    - [ ] Add error handling for unavailable system metrics
+    - [ ] Test accuracy under system load and verify metric updates
+   - *Status*: 🔳 In Progress
+   - *Blockers*: None
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
   - *Status*: 🔳 TODO
