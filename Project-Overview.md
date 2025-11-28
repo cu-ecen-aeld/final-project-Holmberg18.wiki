@@ -75,12 +75,22 @@ The project is organized into three 1-week sprints following Agile methodology:
 
 **Goal:** Establish basic system monitoring capabilities
 - [x] **Task 1:** Buildroot configuration for RPi4 with web server
-  - *Definition of Done:* RPi4 boots to network login prompt, lighttpd starts automatically
+  - *Definition of Done:* 
+       - [x] Custom buildroot image was successfully compiled
+       - [x] Raspberry Pi 4 boots to the network login prompt
+       - [x] lighttpd web server starts automatically on boot
+       - [x] Web interface is accessible via localhost
+       - [x] Validated system monitor infrastructure is operational
   - *Status*: ✔️ Complete
   - *Verification*: Successful boot to login prompt, lighttpd auto-starts
   - *Blockers*: None
 - [x] **Task 2:** System monitor daemon for temperature reading
-  - *Definition of Done:* Daemon runs at startup, logs temperature data to console
+  - *Definition of Done:*
+       - [x] System monitor daemon starts automatically on boot
+       - [x] Successfully reads CPU temperature from the thermal zone
+       - [x] Logs temperature to console via /dev/tty1 every 2 seconds
+       - [x] Runs as background process
+       - [x] Stable temperature readings (30.7°C - 33.6°C)
   - *Status*: ✔️ Complete
   - *Verification*: Daemon runs at startup, logs temperature every 2 seconds
   - *Blockers*: Sprint 1, Task 1
