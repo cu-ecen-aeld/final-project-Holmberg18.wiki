@@ -136,10 +136,8 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] Test accuracy under system load and verify metric updates
    - *Status*: :white_check_mark:
    - *Blockers*: None
-- **Task 3:** Final documentation and demo video
-  - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
-  - *Status*: 🔳 TODO
-  - *Blockers*: None
+
+**Sprint 3 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 3 Project Tasks updated.
 
 ### Timeline Adjustments
 - *Original completion date*: 11.24.2025
