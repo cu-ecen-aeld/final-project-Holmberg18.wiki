@@ -147,9 +147,17 @@ The project is organized into three 1-week sprints following Agile methodology:
    - *Status*: ✔️ Complete
    - *Blockers*: Sprint 3: Task 1
 - **Task 3:** Final documentation and demo video
-  - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
+  - *Definition of Done:* 
+    - [ ] All wiki pages updated
+    - [ ] 3-5 minute demo video created
+    - [ ] Video Sections include
+      -  Introduction and project overview (approx 30 sec)
+      -  Hardware setup of RPi4 setup and boot (approx 45 sec)
+      -  Software demo and core functionality demonstration (approx 2-3 min)
+      -  Challenges and learnings including key takeaways (approx 45 sec)
+      -  Conclusion, summary and future possibilities (approx 30 sec)
   - *Status*: ➕ In Progress
-  - *Blockers*: Sprints 3: Tasks 1 and 2
+  - *Blockers*: Sprint 3: Tasks 1 and 2
 
 ### Timeline Adjustments
 - *Original completion date*: 11.24.2025
