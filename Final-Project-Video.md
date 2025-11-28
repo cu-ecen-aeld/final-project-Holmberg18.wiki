@@ -1,9 +1,6 @@
 ## **Overview**
 This video demonstrates the RPi4 System Health Monitor, a complete embedded Linux solution showcasing full-stack development from custom operating system to real-time web interface.
 
-## **Video Outline**
-See [demo_video_link]
-
 The video demonstrates:
 - **Setup of custom Buildroot image** on Raspberry Pi 4 hardware
 - **Connection to system monitor daemon** using web interface
