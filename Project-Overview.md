@@ -76,12 +76,12 @@ The project is organized into three 1-week sprints following Agile methodology:
 **Goal:** Establish basic system monitoring capabilities
 - [x] **Task 1:** Buildroot configuration for RPi4 with web server
   - *Definition of Done:* RPi4 boots to network login prompt, lighttpd starts automatically
-  - *Status*: :white_check_mark: COMPLETED
+  - *Status*: ✔️ Complete
   - *Verification*: Successful boot to login prompt, lighttpd auto-starts
   - *Blockers*: None
 - [x] **Task 2:** System monitor daemon for temperature reading
   - *Definition of Done:* Daemon runs at startup, logs temperature data to console
-  - *Status*: :white_check_mark: COMPLETED
+  - *Status*: ✔️ Complete
   - *Verification*: Daemon runs at startup, logs temperature every 2 seconds
   - *Blockers*: Sprint 1, Task 1
 
@@ -98,7 +98,7 @@ The project is organized into three 1-week sprints following Agile methodology:
      - [x] Web server (lighttpd) has permissions to read
      - [x] JSON syntax is valid and is able to be parsed by standard JSON libraries
      - [x] Include screenshots of working build with no errors or crashes
-  - *Status*: :white_check_mark: COMPLETED
+  - *Status*: ✔️ Complete
   - *Blockers*: None
 - **Task 2:** Dynamic web interface with auto-refresh
   - *Definition of Done:*
@@ -109,13 +109,13 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] A useful visual indicator for showing the last update time
     - [x] Error handling in case of missing or unavailable JSON data
     - [x] Provide screenshots for each completed subtask of DoD w/ no errors or crashes
-  - *Status*: :white_check_mark: COMPLETED
+  - *Status*: ✔️ Complete
   - *Blockers*: None
 
 **Sprint 2 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 2 Project Tasks updated.
 
 
-### Sprint 3: Polish & Advanced Features - 🔳 Development COMPLETED, Sprint complete pending DEMO VIDEO - [Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-3-complete)
+### Sprint 3: Polish & Advanced Features - ➕ Development COMPLETED, Sprint complete pending DEMO VIDEO - [Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-3-complete)
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
   - *Definition of Done:*
@@ -124,7 +124,7 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] Extend JSON API to include fan speed data
     - [x] Update web interface to display fan speed visually
     - [x] Test algorithm logic across all temperature boundaries
-  - *Status*: :white_check_mark:
+  - *Status*: ✔️ Complete
   - *Blockers*: None
 - **Task 2:** System resource monitoring (CPU, memory)
   - *Definition of Done:*
@@ -134,11 +134,11 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] Design and implement comprehensive resource display on the web dashboard
     - [x] Add error handling for unavailable system metrics
     - [x] Test accuracy under system load and verify metric updates
-   - *Status*: :white_check_mark:
+   - *Status*: ✔️ Complete
    - *Blockers*: None
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
-  - *Status*: 🔳 In Progress
+  - *Status*: ➕ In Progress
   - *Blockers*: None
 
 ### Timeline Adjustments
