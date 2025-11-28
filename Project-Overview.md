@@ -125,7 +125,7 @@ The project is organized into three 1-week sprints following Agile methodology:
 **Sprint 2 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 2 Project Tasks updated.
 
 
-### Sprint 3: Polish & Advanced Features - ➕ Development COMPLETED, Sprint complete pending DEMO VIDEO - [Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-3-complete)
+### Sprint 3: Polish & Advanced Features - ➕ Development COMPLETED, Sprint complete pending demo video - [Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-3-complete)
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
   - *Definition of Done:*
