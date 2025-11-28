@@ -115,31 +115,31 @@ The project is organized into three 1-week sprints following Agile methodology:
 **Sprint 2 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 2 Project Tasks updated.
 
 
-### Sprint 3: Polish & Advanced Features 🔳 Current Sprint (In Progress)
+### Sprint 3: Polish & Advanced Features :white_check_mark: COMPLETED - [Release](https://github.com/cu-ecen-aeld/final-project-Holmberg18/releases/tag/sprint-3-complete)
 **Goal:** Complete all functionality and prepare demo
 - **Task 1:** Virtual fan control algorithm implementation
   - *Definition of Done:*
-    - [ ] Define temperature thresholds for fan speed levels
-    - [ ] Implement fan control algorithm in the system monitor daemon
-    - [ ] Extend JSON API to include fan speed data
-    - [ ] Update web interface to display fan speed visually
-    - [ ] Test algorithm logic across all temperature boundaries
-  - *Status*: 🔳 In Progress
+    - [x] Define temperature thresholds for fan speed levels
+    - [x] Implement fan control algorithm in the system monitor daemon
+    - [x] Extend JSON API to include fan speed data
+    - [x] Update web interface to display fan speed visually
+    - [x] Test algorithm logic across all temperature boundaries
+  - *Status*: :white_check_mark:
   - *Blockers*: None
 - **Task 2:** System resource monitoring (CPU, memory)
   - *Definition of Done:*
-    - [ ] Identify /proc filesystem sources for CPU and memory metrics
-    - [ ] Implement data collection functions for system resources in the daemon
-    - [ ] Expand JSON structure to include CPU, memory, and load average data
-    - [ ] Design and implement comprehensive resource display on the web dashboard
-    - [ ] Add error handling for unavailable system metrics
-    - [ ] Test accuracy under system load and verify metric updates
-   - *Status*: 🔳 In Progress
+    - [x] Identify /proc filesystem sources for CPU and memory metrics
+    - [x] Implement data collection functions for system resources in the daemon
+    - [x] Expand JSON structure to include CPU, memory, and load average data
+    - [x] Design and implement comprehensive resource display on the web dashboard
+    - [x] Add error handling for unavailable system metrics
+    - [x] Test accuracy under system load and verify metric updates
+   - *Status*: :white_check_mark:
    - *Blockers*: None
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
   - *Status*: 🔳 TODO
-  - *Blockers*: Sprint 3, Tasks 1 and 2
+  - *Blockers*: None
 
 ### Timeline Adjustments
 - *Original completion date*: 11.24.2025
