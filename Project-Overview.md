@@ -88,7 +88,7 @@ The project is organized into three 1-week sprints following Agile methodology:
   - *Definition of Done:*
        - [x] System monitor daemon starts automatically on boot
        - [x] Successfully reads CPU temperature from the thermal zone
-       - [x] Logs temperature to console via /dev/tty1 every 2 seconds
+       - [x] Logs temperature to console via `/dev/tty1` every 2 seconds
        - [x] Runs as background process
        - [x] Stable temperature readings (30.7°C - 33.6°C)
   - *Status*: ✔️ Complete
@@ -109,7 +109,7 @@ The project is organized into three 1-week sprints following Agile methodology:
      - [x] JSON syntax is valid and is able to be parsed by standard JSON libraries
      - [x] Include screenshots of working build with no errors or crashes
   - *Status*: ✔️ Complete
-  - *Blockers*: None
+  - *Blockers*: Sprint 1, Task 2
 - **Task 2:** Dynamic web interface with auto-refresh
   - *Definition of Done:*
     - [x] Web page automatically refreshes temperature display every 2 seconds
@@ -120,7 +120,7 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] Error handling in case of missing or unavailable JSON data
     - [x] Provide screenshots for each completed subtask of DoD w/ no errors or crashes
   - *Status*: ✔️ Complete
-  - *Blockers*: None
+  - *Blockers*: Sprint 2, Task 2
 
 **Sprint 2 Outcome**: Build process is stable, hardware testing procedure documented. Sprint 2 Project Tasks updated.
 
@@ -135,7 +135,7 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] Update web interface to display fan speed visually
     - [x] Test algorithm logic across all temperature boundaries
   - *Status*: ✔️ Complete
-  - *Blockers*: None
+  - *Blockers*: Sprint 2, Task 1
 - **Task 2:** System resource monitoring (CPU, memory)
   - *Definition of Done:*
     - [x] Identify /proc filesystem sources for CPU and memory metrics
@@ -145,7 +145,7 @@ The project is organized into three 1-week sprints following Agile methodology:
     - [x] Add error handling for unavailable system metrics
     - [x] Test accuracy under system load and verify metric updates
    - *Status*: ✔️ Complete
-   - *Blockers*: None
+   - *Blockers*: Sprint 2, Task 1, Sprint 3 Task 1
 - **Task 3:** Final documentation and demo video
   - *Definition of Done:* All wiki pages updated, 3-5 minute demo video created
   - *Status*: ➕ In Progress
