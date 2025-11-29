@@ -16,7 +16,7 @@ Finding the correct Buildroot configuration and Raspberry Pi 4 firmware componen
 Implementing reliable WiFi connectivity in our minimal embedded environment required integrating the correct wireless firmware and drivers, and troubleshooting the network initialization sequence to ensure consistent connectivity.
 
 **Challenge 3: Real-Time System Integration**
-Coordinating the system monitor daemon, web server, and JSON API to work harmoniously while maintaining minimal resource usage and ensuring real-time data accuracy.
+Coordinating the system monitor daemon, web server, and JSON API to work together while maintaining minimal resource usage and ensuring real-time data accuracy.
 
 ## **Lessons Learned**
 The most important topics I learned from this project were:
