@@ -32,3 +32,7 @@ Developing the monitor daemon provided deep experience with system programming, 
 
 **Lesson 4: Embedded Web Technologies**
 Creating a responsive web interface for an embedded system taught me about resource optimization, efficient JSON APIs, and client-side rendering techniques suitable for low-bandwidth, resource-constrained scenarios.
+
+## Next Steps
+
+Looking forward, this project creates a good foundation for my next idea: building a distributed sensor network. I could deploy multiple Raspberry Pi Zero monitors across an environment, have them report data to a central server, and create a unified dashboard to view the entire system's health in one place.
